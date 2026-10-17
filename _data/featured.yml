@@ -61,3 +61,31 @@
   date: 2025-08-01
   url: "https://www.albany.edu/news-center/news/2025-ualbany-celebrates-more-50-scholars-annual-initiative-women-awards-ceremony"
   icon: "fas fa-newspaper"
+
+- title: "Korean Wave in South Asia"
+  source: "Springer Nature"
+  type: "Book"
+  date: 2022-01-01
+  url: "https://link.springer.com/book/10.1007/978-981-16-8710-5"
+  icon: "fas fa-book"
+
+- title: "The Challenges Faced by Women in the Workplace"
+  source: "Sri Lanka Unites"
+  type: "Social Media Post"
+  date: 2021-06-01
+  url: "https://www.facebook.com/srilankaunites.org/posts/-join-us-on-the-4th-of-june-for-a-discussion-on-the-challenges-faced-by-women-in/4003076783111278/"
+  icon: "fab fa-facebook"
+
+- title: "Can Gastrodiplomacy Revive Tourism in Sri Lanka?"
+  source: "Daily Mirror"
+  type: "Newspaper Article"
+  date: 2019-11-01
+  url: "https://www.dailymirror.lk/features/Can-gastrodiplomacy-revive-tourism-in-Sri-Lanka/185-177350"
+  icon: "fas fa-newspaper"
+
+- title: "Can Gastrodiplomacy Revive Tourism in Sri Lanka?"
+  source: "The Lakshman Kadirgamar Institute"
+  type: "Blog Post"
+  date: 2019-10-01
+  url: "https://lki.lk/publication/can-gastrodiplomacy-revive-tourism-in-sri-lanka/"
+  icon: "fas fa-pen-nib"
