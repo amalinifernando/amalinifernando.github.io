@@ -1,0 +1,12 @@
+# "Currently presenting" box at the top of the Research page.
+# Shown only while this list has entries; delete the entry after the conference.
+- title: "Who Writes the Law: Model Legislation and Interest Group Influence in Consumer Data Privacy Policy"
+  venue: "Northeastern Political Science Association (NPSA) Conference"
+  links:
+    - label: "Presentation handout"
+      file: /files/research/Fernando_NPSA_2026_Handout.pdf
+      icon: "fas fa-file-pdf"
+      primary: true
+    - label: "Full paper (draft)"
+      file: /files/research/Fernando_Who_Writes_the_Law_Draft.pdf
+      icon: "fas fa-file-alt"

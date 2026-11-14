@@ -8,6 +8,43 @@ tab_title: "Research"
 
 {% include page-styles.html %}
 
+{% include base_path %}
+{% if site.data.presenting and site.data.presenting.size > 0 %}
+<style>
+  .presenting-box {
+    margin: 20px 0 10px;
+    padding: 22px 24px;
+    background: var(--port-bg);
+    border: 1px solid var(--port-border);
+    border-left: 4px solid var(--link-color);
+    border-radius: 6px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.04);
+    scroll-margin-top: 90px; /* keep the box clear of the fixed header when linked to directly */
+  }
+  .presenting-label {
+    font-size: 0.72em;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--link-color);
+    margin-bottom: 8px;
+  }
+  .presenting-box .entry-actions .meta-btn { font-size: 0.8em; padding: 7px 14px; }
+</style>
+{% for talk in site.data.presenting %}
+<div class="presenting-box" id="presenting">
+  <div class="presenting-label"><i class="fas fa-microphone-alt"></i> Presenting now &middot; follow along</div>
+  <div class="entry-title" style="font-size: 1.05em;">{{ talk.title }}</div>
+  <div class="entry-sub">{{ talk.venue }}</div>
+  <div class="entry-actions" style="margin-top: 14px;">
+    {% for link in talk.links %}
+    <a class="meta-btn {% if link.primary %}primary{% else %}link{% endif %}" href="{{ base_path }}{{ link.file }}" target="_blank" rel="noopener"><i class="{{ link.icon }}"></i> {{ link.label }}</a>
+    {% endfor %}
+  </div>
+</div>
+{% endfor %}
+{% endif %}
+
 {% if site.author.googlescholar %}
 <div class="note-box">
   <i class="fas fa-graduation-cap" style="color: var(--port-muted); margin-right: 8px;"></i>
