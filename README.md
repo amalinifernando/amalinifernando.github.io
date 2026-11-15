@@ -14,7 +14,7 @@ Built with Jekyll using the [Minimal Academic Site](https://github.com/minimalac
 | "Featured" links on the home page | `_data/featured.yml` |
 | Work experience | `_data/work.yml` |
 | Papers and their links | `_data/papers.yml` |
-| "Presenting now" box at the top of the Research page (short link: `/npsa/`) | `_data/presenting.yml`, files in `files/research/` |
+| "Presenting now" box at the top of the Research page (hidden while empty) | `_data/presenting.yml`, files in `files/research/` |
 | Conference presentations | `_data/presentations.yml` |
 | Classes on the Teaching page | `_data/teaching.yml` |
 | Course materials hubs (one page per course) | `_teaching/rpos-303.html`, `rpos-399.html`, `rpos-522.html` |
