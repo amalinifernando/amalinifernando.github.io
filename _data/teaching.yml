@@ -15,10 +15,10 @@ roles:
     name: Information Policy in the US
     terms: Fall 2025 (Synchronous, Undergraduate)
     hub: "/teaching/rpos-399/"
-  - code: RPOS 522
+  - code: RPAD 522
     name: Politics and Policy
     terms: Winter 2025 (Asynchronous, Master's)
-    hub: "/teaching/rpos-522/"
+    hub: "/teaching/rpad-522/"
 - role: Teaching Assistant
   institution: Department of Political Science, University at Albany (SUNY)
   date: August 2021 &ndash; August 2025

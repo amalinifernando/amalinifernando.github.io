@@ -17,7 +17,7 @@ Built with Jekyll using the [Minimal Academic Site](https://github.com/minimalac
 | "Presenting now" box at the top of the Research page (hidden while empty) | `_data/presenting.yml`, files in `files/research/` |
 | Conference presentations | `_data/presentations.yml` |
 | Classes on the Teaching page | `_data/teaching.yml` |
-| Course materials hubs (one page per course) | `_teaching/rpos-303.html`, `rpos-399.html`, `rpos-522.html` |
+| Course materials hubs (one page per course) | `_teaching/rpos-303.html`, `rpos-399.html`, `rpad-522.html` |
 | CV PDF (linked from the Download CV button) | `files/Amalini_Fernando_CV.pdf` |
 | Profile photo | `images/profile.jpg` (set by `avatar` in `_config.yml`) |
 
